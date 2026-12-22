@@ -26,12 +26,12 @@ const mono = JetBrains_Mono({
 
 export const metadata = {
   metadataBase: new URL("https://mohammed-lamchiyakh.vercel.app"),
-  title: "Mohammed Lamchiyakh — Backend & AI Engineer",
+  title: "Mohammed Lamchiyakh | Full Stack & AI Engineer",
   description:
-    "Mohammed Lamchiyakh is a backend & AI-focused full-stack developer building scalable SaaS platforms, REST APIs, and AI-powered automation with Symfony, Laravel, Node.js and React.",
+    "Mohammed Lamchiyakh is a Full Stack & AI engineer in Morocco. He builds web products end to end with NestJS, Next.js, Symfony, Laravel and React, including the AI features.",
   keywords: [
     "Mohammed Lamchiyakh",
-    "Backend Developer",
+    "Full Stack Engineer",
     "Full-Stack Developer",
     "AI Engineer",
     "Symfony",
@@ -47,16 +47,16 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    title: "Mohammed Lamchiyakh — Backend & AI Engineer",
+    title: "Mohammed Lamchiyakh | Full Stack & AI Engineer",
     description:
-      "Backend & AI-focused full-stack developer building scalable SaaS platforms, REST APIs, and AI-powered automation.",
+      "Full Stack & AI engineer in Morocco. I build web products end to end with NestJS, Next.js, Symfony, Laravel and React, including the AI features.",
     siteName: "Mohammed Lamchiyakh",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mohammed Lamchiyakh — Backend & AI Engineer",
+    title: "Mohammed Lamchiyakh | Full Stack & AI Engineer",
     description:
-      "Backend & AI-focused full-stack developer building scalable SaaS platforms, REST APIs, and AI-powered automation.",
+      "Full Stack & AI engineer in Morocco. I build web products end to end with NestJS, Next.js, Symfony, Laravel and React, including the AI features.",
   },
 };
 

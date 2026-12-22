@@ -31,9 +31,9 @@ export default function About() {
         <div className="grid grid-cols-1 items-start gap-14 sm:grid-cols-2">
           <div className="space-y-5 text-lg text-inkSoft">
             <p>
-              I&apos;m Mohammed — a{" "}
+              I&apos;m Mohammed, a{" "}
               <b className="font-semibold text-ink">
-                backend &amp; AI-focused full-stack developer
+                Full Stack &amp; AI engineer
               </b>{" "}
               based in Morocco. I build scalable SaaS platforms, REST APIs, AI
               assistants and automation systems, and{" "}

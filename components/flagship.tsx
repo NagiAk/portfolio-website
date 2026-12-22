@@ -1,8 +1,13 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
-import { flagshipProject as fp } from "@/lib/data";
+import type { neurobaseProject, taqrirProject } from "@/lib/data";
+
+type FlagshipProps = {
+  project: typeof taqrirProject | typeof neurobaseProject;
+};
 
 function Bullet() {
   return (
@@ -21,7 +26,7 @@ function Bullet() {
   );
 }
 
-export default function Flagship() {
+export default function Flagship({ project: fp }: FlagshipProps) {
   return (
     <motion.article
       initial={{ opacity: 0, y: 50 }}
@@ -63,6 +68,24 @@ export default function Flagship() {
           {fp.summary}
         </p>
 
+        {"images" in fp && (
+          <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            {fp.images.map((img) => (
+              <Image
+                key={img.alt}
+                src={img.src}
+                alt={img.alt}
+                quality={90}
+                sizes="(min-width: 640px) 500px, 90vw"
+                className="h-auto w-full rounded-xl border border-line"
+              />
+            ))}
+            <p className="font-mono text-[0.72rem] leading-relaxed text-muted sm:col-span-2">
+              {fp.imagesNote}
+            </p>
+          </div>
+        )}
+
         {/* metrics */}
         <div className="mt-8 grid grid-cols-3 gap-3 border-y border-line py-6">
           {fp.metrics.map((m) => (
@@ -79,7 +102,7 @@ export default function Flagship() {
 
         {/* two columns of substance */}
         <div className="mt-9 grid grid-cols-1 gap-9 sm:grid-cols-2 sm:gap-12">
-          {[fp.ai, fp.platform].map((col, i) => (
+          {fp.columns.map((col, i) => (
             <div key={col.label}>
               <div className="mb-4 font-mono text-xs uppercase tracking-[0.18em] text-muted">
                 <span className={i === 0 ? "text-clay" : "text-teal"}>
@@ -112,19 +135,21 @@ export default function Flagship() {
         </ul>
 
         {/* NDA note */}
-        <p className="mt-7 flex items-start gap-2.5 font-mono text-[0.72rem] leading-relaxed text-muted">
-          <svg
-            viewBox="0 0 24 24"
-            className="mt-[1px] h-3.5 w-3.5 flex-shrink-0 stroke-muted"
-            fill="none"
-            strokeWidth={2}
-            strokeLinecap="round"
-          >
-            <rect x="3" y="11" width="18" height="11" rx="2" />
-            <path d="M7 11V7a5 5 0 0110 0v4" />
-          </svg>
-          {fp.note}
-        </p>
+        {"note" in fp && (
+          <p className="mt-7 flex items-start gap-2.5 font-mono text-[0.72rem] leading-relaxed text-muted">
+            <svg
+              viewBox="0 0 24 24"
+              className="mt-[1px] h-3.5 w-3.5 flex-shrink-0 stroke-muted"
+              fill="none"
+              strokeWidth={2}
+              strokeLinecap="round"
+            >
+              <rect x="3" y="11" width="18" height="11" rx="2" />
+              <path d="M7 11V7a5 5 0 0110 0v4" />
+            </svg>
+            {fp.note}
+          </p>
+        )}
       </div>
     </motion.article>
   );

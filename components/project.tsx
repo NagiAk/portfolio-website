@@ -3,15 +3,20 @@
 import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { BsGithub } from "react-icons/bs";
 import { projectsData } from "@/lib/data";
 
-type ProjectProps = (typeof projectsData)[number] & { index: number };
+type ProjectProps = (typeof projectsData)[number] & {
+  index: number;
+  repoUrl?: string;
+};
 
 export default function Project({
   title,
   description,
   tags,
   imageUrl,
+  repoUrl,
   index,
 }: ProjectProps) {
   const alt = index % 2 === 1;
@@ -45,11 +50,22 @@ export default function Project({
             </li>
           ))}
         </ul>
+        {repoUrl && (
+          <a
+            href={repoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${title}, code on GitHub`}
+            className="mt-6 inline-flex items-center gap-2 py-1 text-[0.95rem] font-semibold text-ink underline decoration-clay underline-offset-4 transition-colors hover:text-clay"
+          >
+            <BsGithub aria-hidden /> Code on GitHub
+          </a>
+        )}
       </div>
 
       {/* visual */}
       <div
-        className={`relative order-first aspect-[4/3] overflow-hidden rounded-[18px] border border-line bg-card shadow-[0_18px_50px_-20px_var(--shadow)] transition-transform duration-500 ${
+        className={`relative order-first aspect-[16/10] overflow-hidden rounded-[18px] border border-line bg-card shadow-[0_18px_50px_-20px_var(--shadow)] transition-transform duration-500 ${
           alt
             ? "sm:order-1 group-hover:-translate-y-1.5 group-hover:rotate-1"
             : "group-hover:-translate-y-1.5 group-hover:-rotate-1"

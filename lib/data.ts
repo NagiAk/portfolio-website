@@ -3,8 +3,10 @@ import { LuGraduationCap } from "react-icons/lu";
 import { MdWork } from "react-icons/md";
 import hotel from "@/public/hotel.png";
 import email from "@/public/Email.jpg";
-import clinic from "@/public/clinic.png";
+import clinic from "@/public/clinic.jpg";
 import ecommerce from "@/public/ecommerce.png";
+import taqrirTherapy from "@/public/taqrir-therapy.png";
+import taqrirCalendar from "@/public/taqrir-calendar.png";
 
 export const links = [
   { name: "Home", hash: "#home" },
@@ -61,33 +63,94 @@ export const certificationsData = [
   { title: "Mastering Laravel Framework & PHP", issuer: "Board Infinity" },
 ] as const;
 
-export const flagshipProject = {
-  eyebrow: "Flagship · Production",
+export const taqrirProject = {
+  eyebrow: "Personal project",
+  title: "Taqrir",
+  role: "Design and code",
+  period: "Built from scratch, runs locally",
+  summary:
+    "A web app for speech therapists and psychologists in Morocco. They fill in a questionnaire during the session, get a draft report from their answers, then correct it and share it with the family. It also covers the weekly admin: patient files, calendar and invoices.",
+  images: [
+    {
+      src: taqrirTherapy,
+      alt: "Taqrir therapy page in French, showing goals and session scores for a fictional demo patient",
+    },
+    {
+      src: taqrirCalendar,
+      alt: "Taqrir weekly calendar in Arabic, laid out right to left, with fictional demo patients",
+    },
+  ],
+  imagesNote: "Screenshots from the demo clinic. The patients are fictional.",
+  columns: [
+    {
+      label: "Reports",
+      points: [
+        "AI drafts in French, Arabic or Darija. The practitioner reviews and edits every one",
+        "If the AI is switched off, the app builds a plain draft from the answers",
+        "Several people can edit the same report at once and see each other's cursors",
+        "Print or export to Word, right to left for Arabic",
+      ],
+    },
+    {
+      label: "The rest of the week",
+      points: [
+        "The session form keeps saving on the device if the connection drops, then syncs",
+        "Calendar, therapy goals and home exercises",
+        "Invoices and receipts in dirhams",
+        "Families open a report or sign a consent from a link that expires",
+        "The whole interface switches between French and Arabic",
+      ],
+    },
+  ],
+  stack: [
+    "NestJS",
+    "Next.js",
+    "TypeScript",
+    "MySQL",
+    "Drizzle",
+    "Claude API",
+    "TipTap",
+    "Yjs",
+    "WebSockets",
+    "Tailwind",
+    "Docker",
+  ],
+  metrics: [
+    { num: "3", label: "Report languages" },
+    { num: "Live", label: "Shared editing" },
+    { num: "RTL", label: "Arabic interface" },
+  ],
+} as const;
+
+export const neurobaseProject = {
+  eyebrow: "Client work · Production",
   title: "Neurobase — AI Medical Reporting SaaS",
   role: "Full-Stack Developer",
   period: "Dec 2024 — Aug 2026 · ~2 years",
   summary:
     "A medical SaaS where clinicians run structured patient consultations and generate clinical reports with AI assistance. I worked across the whole stack, with the AI layer as my main focus — this is where my RAG and LLM experience comes from.",
-  ai: {
-    label: "AI & LLM engineering",
-    points: [
-      "Built conversational AI assistants with persistent thread memory, so the model holds context across an entire consultation",
-      "Implemented token-by-token SSE streaming so long clinical reports render live instead of blocking the UI",
-      "Designed retrieval & prompt pipelines that ground generated text in the clinician's own structured answers and templates",
-      "Automated anonymisation of patient identifiers before any text is sent to an LLM",
-      "Orchestrated multi-step AI workflows for automated questionnaire and template generation",
-    ],
-  },
-  platform: {
-    label: "Platform & security",
-    points: [
-      "REST APIs with Symfony & API Platform, plus role-based access control",
-      "Two-factor authentication over SMS, email and TOTP, on JWT sessions",
-      "Real-time notifications pushed over server-sent events",
-      "Encrypted patient PII at rest, with search handled in the ORM layer",
-      "Stripe subscriptions with tiered access, and Word/PDF report export",
-    ],
-  },
+  columns: [
+    {
+      label: "AI & LLM engineering",
+      points: [
+        "Built conversational AI assistants with persistent thread memory, so the model holds context across an entire consultation",
+        "Implemented token-by-token SSE streaming so long clinical reports render live instead of blocking the UI",
+        "Designed retrieval & prompt pipelines that ground generated text in the clinician's own structured answers and templates",
+        "Automated anonymisation of patient identifiers before any text is sent to an LLM",
+        "Orchestrated multi-step AI workflows for automated questionnaire and template generation",
+      ],
+    },
+    {
+      label: "Platform & security",
+      points: [
+        "REST APIs with Symfony & API Platform, plus role-based access control",
+        "Two-factor authentication over SMS, email and TOTP, on JWT sessions",
+        "Real-time notifications pushed over server-sent events",
+        "Encrypted patient PII at rest, with search handled in the ORM layer",
+        "Stripe subscriptions with tiered access, and Word/PDF report export",
+      ],
+    },
+  ],
   stack: [
     "Symfony",
     "API Platform",
@@ -120,9 +183,10 @@ export const projectsData = [
   {
     title: "Clinic Management System",
     description:
-      "A system for managing medical appointments and patient records, with role-based access (Admin / Doctor), automated scheduling and validation workflows that streamline consultations.",
+      "Patients ask for an appointment through a public form, the front desk accepts or declines it, and the patient gets an email either way. Each doctor manages their own schedule and only sees their own appointments. Covered by feature tests.",
     tags: ["Laravel", "MySQL", "Blade", "Bootstrap"],
     imageUrl: clinic,
+    repoUrl: "https://github.com/NagiAk/Clinic",
   },
   {
     title: "Medical Appointment System — CHU",
@@ -134,9 +198,10 @@ export const projectsData = [
   {
     title: "E-Commerce Platform",
     description:
-      "A full e-commerce platform with an admin dashboard — cart, order tracking and product management, with dynamic UI in Livewire and full CRUD over products, users and orders.",
-    tags: ["Laravel", "Livewire", "Filament", "Tailwind", "MySQL"],
+      "An electronics store with product filters, a cart, and checkout by Stripe or cash on delivery. Staff manage products, orders and users from a Filament dashboard. Feature tests run on GitHub Actions at every push.",
+    tags: ["Laravel", "Livewire", "Filament", "Stripe", "Tailwind", "MySQL"],
     imageUrl: ecommerce,
+    repoUrl: "https://github.com/NagiAk/Laravel-eco-livewire-filament",
   },
 ] as const;
 
@@ -147,15 +212,15 @@ export const skillGroups = [
   },
   {
     category: "Backend",
-    items: ["Symfony", "Laravel", "Node.js", "NestJS", "Express", "REST APIs", "SSE"],
+    items: ["Symfony", "Laravel", "Node.js", "NestJS", "Express", "REST APIs", "SSE", "WebSockets"],
   },
   {
     category: "AI & Automation",
-    items: ["AI Assistants", "RAG Pipelines", "LLM APIs", "Prompt Engineering", "n8n"],
+    items: ["AI Assistants", "RAG Pipelines", "LLM APIs", "Claude API", "Prompt Engineering", "n8n"],
   },
   {
     category: "Databases",
-    items: ["MySQL", "PostgreSQL", "MongoDB", "Supabase"],
+    items: ["MySQL", "PostgreSQL", "MongoDB", "Supabase", "Drizzle"],
   },
   {
     category: "Security & Auth",
@@ -163,6 +228,6 @@ export const skillGroups = [
   },
   {
     category: "Tools",
-    items: ["Git", "Filament", "Livewire"],
+    items: ["Git", "Docker", "Vitest", "Filament", "Livewire"],
   },
 ] as const;

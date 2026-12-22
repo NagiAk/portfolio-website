@@ -4,11 +4,11 @@ import React from "react";
 import SectionHeading from "./section-heading";
 import Project from "./project";
 import Flagship from "./flagship";
-import { projectsData } from "@/lib/data";
+import { neurobaseProject, projectsData, taqrirProject } from "@/lib/data";
 import { useSectionInView } from "@/lib/hooks";
 
 export default function Projects() {
-  const { ref } = useSectionInView("Projects", 0.3);
+  const { ref } = useSectionInView("Projects", 0.05);
 
   return (
     <section
@@ -18,7 +18,10 @@ export default function Projects() {
     >
       <SectionHeading number="02">Selected Work</SectionHeading>
 
-      <Flagship />
+      <div className="space-y-10">
+        <Flagship project={taqrirProject} />
+        <Flagship project={neurobaseProject} />
+      </div>
 
       <div className="mb-2 mt-20 font-mono text-xs uppercase tracking-[0.18em] text-muted">
         Earlier projects

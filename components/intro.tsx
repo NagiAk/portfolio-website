@@ -65,7 +65,7 @@ export default function Intro() {
                   ease: [0.22, 1, 0.36, 1],
                 }}
               >
-                <em className="italic text-clay">backend</em> &amp;{" "}
+                <em className="italic text-clay">full stack</em> &amp;{" "}
                 <em className="italic text-clay">AI</em> engineer.
               </motion.span>
             </span>
@@ -79,8 +79,7 @@ export default function Intro() {
           >
             I build <b className="font-semibold text-ink">scalable SaaS platforms</b>,
             REST APIs, and{" "}
-            <span className="font-semibold text-teal">AI-powered automation</span>{" "}
-            — backend-focused, with a soft spot for RAG &amp; LLM workflows.
+            <span className="font-semibold text-teal">AI-powered automation</span>, with a soft spot for RAG &amp; LLM workflows.
           </motion.p>
 
           <motion.div
