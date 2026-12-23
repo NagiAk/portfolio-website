@@ -28,7 +28,7 @@ export const experiencesData = [
     date: "Dec 2024 — Aug 2026",
   },
   {
-    title: "Full-Stack Developer — Screenday",
+    title: "Full-Stack Developer, internship — Screenday",
     location: "Morocco",
     description:
       "Developed backend APIs and business features for a school-management platform, implemented mobile-integration APIs, optimised database queries and built responsive frontend interfaces.",
@@ -36,12 +36,12 @@ export const experiencesData = [
     date: "Oct 2024 — Dec 2024",
   },
   {
-    title: "Web Developer — CHU Fes",
+    title: "Web Developer, internship — CHU Hassan II",
     location: "Fes, Morocco",
     description:
       "Built a medical appointment-management system based on doctor availability, automated scheduling and patient-data validation, and implemented notification workflows.",
     icon: React.createElement(MdWork),
-    date: "March 2024",
+    date: "Apr 2024 — May 2024",
   },
 ] as const;
 
@@ -68,6 +68,7 @@ export const taqrirProject = {
   title: "Taqrir",
   role: "Design and code",
   period: "Built from scratch, runs locally",
+  repoUrl: "https://github.com/NagiAk/Taqrir",
   summary:
     "A web app for speech therapists and psychologists in Morocco. They fill in a questionnaire during the session, get a draft report from their answers, then correct it and share it with the family. It also covers the weekly admin: patient files, calendar and invoices.",
   images: [
@@ -166,7 +167,7 @@ export const neurobaseProject = {
   ],
   metrics: [
     { num: "~2 yrs", label: "In production" },
-    { num: "~30%", label: "Backend perf gain" },
+    { num: "20–30%", label: "Backend perf gain" },
     { num: "SSE", label: "Live AI streaming" },
   ],
   note: "Private commercial product — source code under NDA, so no public repo or demo.",
@@ -181,19 +182,19 @@ export const projectsData = [
     imageUrl: hotel,
   },
   {
+    title: "Medical Appointment System — CHU",
+    description:
+      "My internship project at CHU Hassan II in Fes: an appointment system driven by doctor availability, with automated scheduling, patient-data validation, and notification workflows that cut manual coordination.",
+    tags: ["Laravel", "MySQL", "Notifications"],
+    imageUrl: email,
+  },
+  {
     title: "Clinic Management System",
     description:
-      "Patients ask for an appointment through a public form, the front desk accepts or declines it, and the patient gets an email either way. Each doctor manages their own schedule and only sees their own appointments. Covered by feature tests.",
+      "A more advanced version of the CHU app, which I built on my own after the internship. Patients ask for an appointment through a public form, the front desk accepts or declines it, and the patient gets an email either way. Each doctor manages their own schedule and only sees their own appointments. Covered by feature tests.",
     tags: ["Laravel", "MySQL", "Blade", "Bootstrap"],
     imageUrl: clinic,
     repoUrl: "https://github.com/NagiAk/Clinic",
-  },
-  {
-    title: "Medical Appointment System — CHU",
-    description:
-      "An appointment system driven by doctor availability, with automated scheduling, patient-data validation, and notification workflows that cut manual coordination.",
-    tags: ["Laravel", "MySQL", "Notifications"],
-    imageUrl: email,
   },
   {
     title: "E-Commerce Platform",

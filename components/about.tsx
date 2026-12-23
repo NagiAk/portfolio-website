@@ -7,8 +7,8 @@ import { useSectionInView } from "@/lib/hooks";
 
 const stats = [
   { num: "~50%", label: "Faster load times" },
-  { num: "~30%", label: "Backend perf gain" },
-  { num: "3", label: "Industries shipped" },
+  { num: "20–30%", label: "Backend perf gain" },
+  { num: "3", label: "Working languages" },
 ];
 
 export default function About() {
@@ -49,9 +49,9 @@ export default function About() {
               </b>
               , with AI-powered workflows like{" "}
               <b className="font-semibold text-ink">RAG pipelines and LLM
-              integrations</b>. I&apos;ve shipped production platforms across
-              healthcare, e-commerce and management, designed secure multi-role
-              authentication, and optimised backends for real performance gains.
+              integrations</b>. I spent close to two years on a medical SaaS
+              running in production, working on multi-role authentication, the AI
+              features and backend performance.
               I work fluently in Arabic, French and English, and I&apos;m
               currently going deeper with Next.js &amp; TypeScript.
             </p>

@@ -3,6 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { BsGithub } from "react-icons/bs";
 import type { neurobaseProject, taqrirProject } from "@/lib/data";
 
 type FlagshipProps = {
@@ -133,6 +134,18 @@ export default function Flagship({ project: fp }: FlagshipProps) {
             </li>
           ))}
         </ul>
+
+        {"repoUrl" in fp && (
+          <a
+            href={fp.repoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${fp.title}, code on GitHub`}
+            className="mt-7 inline-flex items-center gap-2 py-1 text-[0.95rem] font-semibold text-ink underline decoration-clay underline-offset-4 transition-colors hover:text-clay"
+          >
+            <BsGithub aria-hidden /> Code on GitHub
+          </a>
+        )}
 
         {/* NDA note */}
         {"note" in fp && (

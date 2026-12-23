@@ -25,7 +25,7 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://mohammed-lamchiyakh.vercel.app"),
+  metadataBase: new URL("https://mohammed--portfolio.vercel.app"),
   title: "Mohammed Lamchiyakh | Full Stack & AI Engineer",
   description:
     "Mohammed Lamchiyakh is a Full Stack & AI engineer in Morocco. He builds web products end to end with NestJS, Next.js, Symfony, Laravel and React, including the AI features.",
@@ -51,9 +51,19 @@ export const metadata = {
     description:
       "Full Stack & AI engineer in Morocco. I build web products end to end with NestJS, Next.js, Symfony, Laravel and React, including the AI features.",
     siteName: "Mohammed Lamchiyakh",
+    url: "/",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "Mohammed Lamchiyakh, Full Stack & AI Engineer",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
+    images: ["/og.png"],
     title: "Mohammed Lamchiyakh | Full Stack & AI Engineer",
     description:
       "Full Stack & AI engineer in Morocco. I build web products end to end with NestJS, Next.js, Symfony, Laravel and React, including the AI features.",

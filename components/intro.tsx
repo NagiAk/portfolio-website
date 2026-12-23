@@ -39,10 +39,10 @@ export default function Intro() {
 
           <h1 className="mb-6 font-display text-[clamp(2.6rem,8.5vw,6rem)] font-normal leading-[0.98] tracking-tightest">
             {["Mohammed", "Lamchiyakh,"].map((word, i) => (
-              <span key={word} className="block overflow-hidden">
+              <span key={word} className="-mb-[0.2em] block overflow-hidden pb-[0.2em]">
                 <motion.span
                   className="inline-block"
-                  initial={{ y: "110%" }}
+                  initial={{ y: "130%" }}
                   animate={{ y: 0 }}
                   transition={{
                     delay: REVEAL + i * 0.08,
@@ -51,13 +51,13 @@ export default function Intro() {
                   }}
                 >
                   {word}
-                </motion.span>
+                </motion.span>{" "}
               </span>
             ))}
-            <span className="block overflow-hidden">
+            <span className="-mb-[0.2em] block overflow-hidden pb-[0.2em]">
               <motion.span
                 className="inline-block"
-                initial={{ y: "110%" }}
+                initial={{ y: "130%" }}
                 animate={{ y: 0 }}
                 transition={{
                   delay: REVEAL + 0.16,
