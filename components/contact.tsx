@@ -22,7 +22,7 @@ export default function Contact() {
       return;
     }
 
-    toast.success("Message sent — merci!");
+    toast.success("Message sent, merci!");
     if (emailRef.current) emailRef.current.value = "";
     if (messageRef.current) messageRef.current.value = "";
   };
@@ -37,7 +37,7 @@ export default function Contact() {
       viewport={{ once: true }}
       transition={{ duration: 0.8 }}
     >
-      <span className="eyebrow justify-center">06 — Get in touch</span>
+      <span className="eyebrow justify-center">06 - Get in touch</span>
 
       <h2 className="mt-5 font-display text-[clamp(2.2rem,7vw,4.5rem)] font-medium leading-[1.05] tracking-tightest">
         Let&apos;s build

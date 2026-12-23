@@ -7,7 +7,7 @@ import { useSectionInView } from "@/lib/hooks";
 
 const stats = [
   { num: "~50%", label: "Faster load times" },
-  { num: "20–30%", label: "Backend perf gain" },
+  { num: "20-30%", label: "Backend perf gain" },
   { num: "3", label: "Working languages" },
 ];
 
@@ -39,8 +39,7 @@ export default function About() {
               assistants and automation systems, and{" "}
               <em className="italic text-clay">
                 the problem-solving is my favourite part
-              </em>{" "}
-              — that moment a stubborn bug or a slow query finally gives way.
+              </em>: that moment a stubborn bug or a slow query finally gives way.
             </p>
             <p>
               I specialise in{" "}

@@ -20,39 +20,39 @@ export const links = [
 
 export const experiencesData = [
   {
-    title: "Full-Stack Developer — Neurobase",
+    title: "Full-Stack Developer - Neurobase",
     location: "Remote · Morocco",
     description:
       "Built a medical-SaaS platform with Symfony, React and AI tooling. Designed and integrated REST APIs, optimised backend logic and database performance, and shipped AI assistants, RAG workflows and automation that improved operational efficiency.",
     icon: React.createElement(MdWork),
-    date: "Dec 2024 — Aug 2026",
+    date: "Dec 2024 - Aug 2026",
   },
   {
-    title: "Full-Stack Developer, internship — Screenday",
+    title: "Full-Stack Developer, internship - Screenday",
     location: "Morocco",
     description:
       "Developed backend APIs and business features for a school-management platform, implemented mobile-integration APIs, optimised database queries and built responsive frontend interfaces.",
     icon: React.createElement(MdWork),
-    date: "Oct 2024 — Dec 2024",
+    date: "Oct 2024 - Dec 2024",
   },
   {
-    title: "Web Developer, internship — CHU Hassan II",
+    title: "Web Developer, internship - CHU Hassan II",
     location: "Fes, Morocco",
     description:
       "Built a medical appointment-management system based on doctor availability, automated scheduling and patient-data validation, and implemented notification workflows.",
     icon: React.createElement(MdWork),
-    date: "Apr 2024 — May 2024",
+    date: "Apr 2024 - May 2024",
   },
 ] as const;
 
 export const studiesData = [
   {
-    title: "DTS — Full-Stack Web Development",
+    title: "DTS - Full-Stack Web Development",
     location: "ISTA Al Adarissa, Fes",
     description:
       "Diploma in full-stack web development at the Institut Spécialisé de Technologie Appliquée Al Adarissa, where I built my foundation across the modern web stack.",
     icon: React.createElement(LuGraduationCap),
-    date: "2022 — 2024",
+    date: "2022 - 2024",
   },
 ] as const;
 
@@ -125,11 +125,11 @@ export const taqrirProject = {
 
 export const neurobaseProject = {
   eyebrow: "Client work · Production",
-  title: "Neurobase — AI Medical Reporting SaaS",
+  title: "Neurobase - AI Medical Reporting SaaS",
   role: "Full-Stack Developer",
-  period: "Dec 2024 — Aug 2026 · ~2 years",
+  period: "Dec 2024 - Aug 2026 · ~2 years",
   summary:
-    "A medical SaaS where clinicians run structured patient consultations and generate clinical reports with AI assistance. I worked across the whole stack, with the AI layer as my main focus — this is where my RAG and LLM experience comes from.",
+    "A medical SaaS where clinicians run structured patient consultations and generate clinical reports with AI assistance. I worked across the whole stack, with the AI layer as my main focus. This is where my RAG and LLM experience comes from.",
   columns: [
     {
       label: "AI & LLM engineering",
@@ -167,10 +167,10 @@ export const neurobaseProject = {
   ],
   metrics: [
     { num: "~2 yrs", label: "In production" },
-    { num: "20–30%", label: "Backend perf gain" },
+    { num: "20-30%", label: "Backend perf gain" },
     { num: "SSE", label: "Live AI streaming" },
   ],
-  note: "Private commercial product — source code under NDA, so no public repo or demo.",
+  note: "Private commercial product, source code under NDA, so no public repo or demo.",
 } as const;
 
 export const projectsData = [
@@ -182,7 +182,7 @@ export const projectsData = [
     imageUrl: hotel,
   },
   {
-    title: "Medical Appointment System — CHU",
+    title: "Medical Appointment System - CHU",
     description:
       "My internship project at CHU Hassan II in Fes: an appointment system driven by doctor availability, with automated scheduling, patient-data validation, and notification workflows that cut manual coordination.",
     tags: ["Laravel", "MySQL", "Notifications"],

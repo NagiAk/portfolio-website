@@ -6,7 +6,7 @@ type StarProps = {
   inner?: boolean;
 };
 
-// Moroccan eight-point star (khatim) — the recurring brand mark.
+// Moroccan eight-point star (khatim), the recurring brand mark.
 export default function Star({
   className = "",
   strokeWidth = 4,
